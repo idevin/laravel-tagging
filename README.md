@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="laravel-tagging header" width="100%"></p>
+
 Laravel Taggable Trait
 ============
 
